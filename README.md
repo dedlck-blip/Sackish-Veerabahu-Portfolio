@@ -5,7 +5,7 @@ A responsive, static portfolio prepared for GitHub Pages. The site uses plain HT
 ## Publish with GitHub Pages
 
 1. Create a GitHub repository. For a user site, name it `YOUR-USERNAME.github.io`; otherwise any repository can be used for a project site.
-2. Add `index.html`, `styles.css`, and this `README.md` to the repository's root and push them to the `main` branch.
+2. Add `index.html`, `styles.css`, this `README.md`, and the complete `artifacts/` folder (with all five source files) to the repository's root, then push them to the `main` branch. Keep the folder name and file paths unchanged so the download buttons work.
 3. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 4. GitHub will show the published URL in the Pages settings when deployment completes.
 
@@ -19,7 +19,7 @@ The five project cards are based on the documents and presentation supplied for 
 4. Commercial AI and the Cruise robotaxi incident — individual ethical analysis.
 5. Recent robotics AI developments — individual research discussion.
 
-Each artifact includes an introduction, description, objective, process, tools or technologies, unique value, relevance, and references where applicable. Group work is labeled as group work. The content summarizes the supplied materials; add project links, visuals, implementation details, or verified outcomes if Sakish wants to expand the case studies. Images can be added to an `assets/` folder and linked with relative paths.
+Each project card links to the original uploaded file in the `artifacts/` folder. The five source files are included in the ZIP and are served by GitHub Pages alongside the portfolio. The summaries are intended as introductions; the original documents and presentation are the actual artifacts. Citations and references remain inside those source files.
 
 ## Personalize
 
